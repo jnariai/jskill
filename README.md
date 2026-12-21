@@ -5,7 +5,7 @@ My Claude Code skills.
 ## Install
 
 ```
-/plugin marketplace add <your-github-user>/jskill
+/plugin marketplace add jnariai/jskill
 /plugin install jskill@jskill
 ```
 
