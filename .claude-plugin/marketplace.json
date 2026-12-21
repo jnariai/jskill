@@ -1,0 +1,12 @@
+{
+  "name": "jskill",
+  "owner": { "name": "jnariai" },
+  "description": "My personal skills, as an installable Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "jskill",
+      "source": "./",
+      "description": "My personal agent skills."
+    }
+  ]
+}
